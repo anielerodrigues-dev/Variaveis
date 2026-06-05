@@ -1,2 +1,2 @@
 # Variaveis
-Declarando variáveis com Java, meus primeiros passos.
+Declarando variáveis, meus primeiros passos com Java.
